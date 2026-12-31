@@ -65,7 +65,7 @@
     // itch.io không nhận file nào quá 200 MB mà file .data của game nặng hơn thế. BlenderSource/nen_zip.py cắt nó thành các mảnh
     // Build/bcb_<mã>_NN.bin (dưới 25 MB) và điền danh sách vào DATA_PARTS. Trang tải lần lượt các mảnh, nối lại rồi giải nén ngay
     // trong lúc tải, nên Unity nhận đúng từng byte của file gốc. DATA_PARTS = null (bản build chưa cắt) thì tải file .data như thường.
-    var DATA_PARTS = {"dxt": {"files": ["Build/bcb_de53c879_00.bin", "Build/bcb_de53c879_01.bin", "Build/bcb_de53c879_02.bin", "Build/bcb_de53c879_03.bin"], "sizes": [25165824, 25165824, 25165824, 16513676], "gz": 92011132, "raw": 113825477}, "etc": {"files": ["Build/bcb_20156c98_00.bin", "Build/bcb_20156c98_01.bin", "Build/bcb_20156c98_02.bin"], "sizes": [25165824, 25165824, 17975334], "gz": 68306970, "raw": 80683073}};
+    var DATA_PARTS = {"dxt": {"files": ["Build/bcb_6469b053_00.bin", "Build/bcb_6469b053_01.bin", "Build/bcb_6469b053_02.bin", "Build/bcb_6469b053_03.bin"], "sizes": [25165824, 25165824, 25165824, 17868437], "gz": 93365893, "raw": 115387469}, "etc": {"files": ["Build/bcb_08e6cf57_00.bin", "Build/bcb_08e6cf57_01.bin", "Build/bcb_08e6cf57_02.bin"], "sizes": [25165824, 25165824, 18863256], "gz": 69194892, "raw": 81582076}};
 
     // ===== Gói ảnh theo máy =====
     // Máy tính đọc ảnh nén DXT; iPhone, iPad, Android đọc ETC2. Đưa nhầm loại thì máy phải bung ảnh ra gấp 4–8 lần bộ nhớ, và Safari
